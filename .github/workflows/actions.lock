@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'r-lib/actions@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05'
+        - 'r-lib/actions@1e03434f9fdf4224c0fdecbfa86c12cc9505979a'
     '.github/workflows/codeql.yml': []
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
@@ -13,8 +13,8 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'r-lib/actions@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05':
-        ref: 'v2.14.0'
-        commit: 'sha1-f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05'
+    'r-lib/actions@1e03434f9fdf4224c0fdecbfa86c12cc9505979a':
+        ref: 'v2.14.1'
+        commit: 'sha1-1e03434f9fdf4224c0fdecbfa86c12cc9505979a'
         owner_id: 22618716
         repo_id: 214215524
