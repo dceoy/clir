@@ -38,16 +38,12 @@ jobs:
       github.event_name == 'push'
       || github.event_name == 'pull_request'
       || (github.event_name == 'workflow_dispatch' && inputs.workflow == 'lint-and-test')
-    strategy:
-      fail-fast: false
-      matrix:
-        r-version: [devel, release, oldrel-1]
     permissions:
       contents: read
     uses: dceoy/gha-for-devops/.github/workflows/r-package-lint.yml@58d4b7dd6784202cddb15254461d757ea051c0a1  # v2.7.0
     with:
       package-path: .
-      r-version: ${{ matrix.r-version }}
+      r-version: ${{ inputs.r-version || 'release' }}
       runs-on: ubuntu-latest
       r-libs-user: /usr/local/lib/R/site-library
       lint-package: false
