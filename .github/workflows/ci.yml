@@ -130,10 +130,10 @@ jobs:
       - name: Test installation
         run: |
           clir update
-          clir install foreach doParallel tidyverse
+          clir install foreach doParallel gridExtra
           clir install cran::foreach cran::doParallel
-          clir validate foreach doParallel tidyverse
-          clir session foreach doParallel tidyverse
+          clir validate foreach doParallel gridExtra
+          clir session foreach doParallel gridExtra
       - name: Test uninstallation
         run: |
           clir uninstall foreach doSNOW
