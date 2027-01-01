@@ -40,7 +40,7 @@ jobs:
       || (github.event_name == 'workflow_dispatch' && inputs.workflow == 'lint-and-test')
     permissions:
       contents: read
-    uses: dceoy/gha-for-devops/.github/workflows/r-package-lint.yml@5d6476a56801bf783d4d55ebdca1e45118b5ef46  # v2.7.1
+    uses: dceoy/gha-for-devops/.github/workflows/r-package-lint.yml@0d6fc0e0b876aa0f0b8cdec5c1218eafdf651280  # v2.7.2
     with:
       package-path: .
       r-version: ${{ inputs.r-version || 'release' }}
@@ -146,7 +146,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: dceoy/gha-for-devops/.github/workflows/r-package-format-and-pr.yml@5d6476a56801bf783d4d55ebdca1e45118b5ef46  # v2.7.1
+    uses: dceoy/gha-for-devops/.github/workflows/r-package-format-and-pr.yml@0d6fc0e0b876aa0f0b8cdec5c1218eafdf651280  # v2.7.2
     with:
       package-path: .
       r-version: ${{ inputs.r-version || 'release' }}
@@ -165,6 +165,6 @@ jobs:
       actions: read
       checks: read
       statuses: read
-    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@5d6476a56801bf783d4d55ebdca1e45118b5ef46  # v2.7.1
+    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@0d6fc0e0b876aa0f0b8cdec5c1218eafdf651280  # v2.7.2
     with:
       unconditional: true
